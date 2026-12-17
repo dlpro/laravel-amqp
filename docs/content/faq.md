@@ -18,7 +18,7 @@ Laravel AMQP provides:
 
 ### What PHP versions are supported?
 
-PHP 7.3+ and PHP 8.0+ are supported.
+PHP 8.2.37+, 8.3.38+, 8.4.29+, 8.5.14+ or 8.6.1+ is required.
 
 ## Installation & Configuration
 

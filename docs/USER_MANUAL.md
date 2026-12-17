@@ -35,7 +35,7 @@ The Laravel AMQP package provides a simple and elegant way to work with RabbitMQ
 
 ### Requirements
 
-- PHP 7.3+ or PHP 8.0+
+- PHP 8.2.37+, 8.3.38+, 8.4.29+, 8.5.14+ or 8.6.1+
 - Laravel 6.20+ / Lumen 6.20+
 - RabbitMQ 3.x server
 - php-amqplib/php-amqplib ^3.0

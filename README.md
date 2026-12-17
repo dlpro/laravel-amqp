@@ -40,7 +40,7 @@ A detailed AMQP wrapper for Laravel and Lumen to publish and consume messages, e
 
 ## Requirements
 
-- PHP 8.1 or higher
+- PHP 8.2.37+, 8.3.38+, 8.4.29+, 8.5.14+ or 8.6.1+
 - Laravel 10.x / 11.x / 12.x / 13.x or Lumen 10.x+
 - RabbitMQ 3.x (tested with `rabbitmq:3-management` Docker image)
 
